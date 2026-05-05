@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "907596109859",
+    "project_id": "message-app-7f31f",
+    "storage_bucket": "message-app-7f31f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:907596109859:android:d037998e94404b06713996",
+        "android_client_info": {
+          "package_name": "com.example.message_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "907596109859-dtpr05d7jlc2qjk0d4ijcpftgfsgih69.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.message_app",
+            "certificate_hash": "e4f2cae122b27aa09c5706413d9acfcd0816715f"
+          }
+        },
+        {
+          "client_id": "907596109859-rmu3urjlf6nlhkmi5e07og5lsav4mv98.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzCS7DkIZSctAZJhB-l78uvlDN49fWyHQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "907596109859-9unc50hhb9ajrl9hnsr24nqd2tuosp16.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "907596109859-82lnaaqlkbntfitmcf75rt8rtmtpub6r.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.messageApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
